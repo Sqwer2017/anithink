@@ -7,7 +7,7 @@
 </p>
 
 <p>
-  <strong>🇺🇸 English</strong> &nbsp;•&nbsp; <a href="./README.ru.md">🇷🇺 Русский</a>
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.ru.md">Русский</a>
 </p>
 
 <p>
@@ -38,6 +38,8 @@
 ## ✨ Overview
 
 **AniThink** is a modern, cyberpunk-inspired web application for discovering, tracking, and watching anime solo or synchronized with friends. Designed with a **Material You–style dynamic accent engine**, fluid **Framer Motion** micro-interactions, and an embedded **Live2D AI companion**, it bridges the gap between a sleek media catalog and a realtime social watch platform.
+
+> *Note: The live UI and media metadata are currently in Russian (powered by Shikimori & AniLibria).*
 
 🔗 **Live Deployment:** [https://anithink.vercel.app/](https://anithink.vercel.app/)
 
@@ -88,8 +90,8 @@
       <p align="center"><strong>Custom HLS Player</strong> — AniLibria/Kodik switcher & watchlist controls</p>
     </td>
     <td width="50%">
-      <img src="./docs/screenshots/theme-vapor.png" alt="Vapor Theme & Expanded Sidebar" />
-      <p align="center"><strong>Dynamic Theming</strong> — Vapor accent preset & expanded profile sidebar</p>
+      <img src="./docs/screenshots/theme-vapor.jpg" alt="Vapor Theme & Expanded Sidebar" />
+      <p align="center"><strong>Dynamic Theming</strong> — Vapor accent preset, profile lists & expanded sidebar</p>
     </td>
   </tr>
 </table>

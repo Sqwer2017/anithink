@@ -7,7 +7,7 @@
 </p>
 
 <p>
-  <a href="./README.md">🇺🇸 English</a> &nbsp;•&nbsp; <strong>🇷🇺 Русский</strong>
+  <a href="./README.md">English</a> &nbsp;·&nbsp; <strong>Русский</strong>
 </p>
 
 <p>
@@ -88,8 +88,8 @@
       <p align="center"><strong>Кастомный HLS-плеер</strong> — выбор AniLibria/Kodik и статус просмотра</p>
     </td>
     <td width="50%">
-      <img src="./docs/screenshots/theme-vapor.png" alt="Тема Vapor и раскрытый сайдбар" />
-      <p align="center"><strong>Динамические темы</strong> — пресет Vapor и раскрытый профиль-сайдбар</p>
+      <img src="./docs/screenshots/theme-vapor.jpg" alt="Тема Vapor и раскрытый сайдбар" />
+      <p align="center"><strong>Динамические темы</strong> — пресет Vapor, списки профиля и раскрытый сайдбар</p>
     </td>
   </tr>
 </table>
